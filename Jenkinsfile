@@ -5,7 +5,8 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
-                git 'https://github.com/AhmedElbassuony/cloud-computing-task-4.git'
+                git branch: 'main',
+                    url: 'https://github.com/AhmedElbassuony/cloud-computing-task-4.git'
             }
         }
 
